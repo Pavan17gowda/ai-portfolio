@@ -1,0 +1,21 @@
+Lead ID,Company,Industry,Contact Name,Role,Company Size,Pain Point,Budget Signal,Timeline,Lead Source,Business Fit Score,Decision Maker Score,Pain Point Score,Budget Score,Company Size Score,Total Score,Lead Category
+L001,TechNova Solutions,SaaS,Priya Sharma,Head of Sales,201-500,Manual lead tracking causing delays in follow-up,Mentioned ₹5L quarterly budget,Q3 2026,LinkedIn,20,20,20,20,20,100,Hot Lead
+L002,GreenBridge Logistics,Logistics,Arjun Mehta,Operations Manager,51-200,No visibility into delivery performance metrics,Budget under review,Q4 2026,Google Ads,20,15,20,10,15,80,Hot Lead
+L003,BlueWave Retail,Retail,Kavya Nair,Marketing Head,501-1000,High customer churn with no retention strategy,Confirmed ₹8L annual budget,Q2 2026,Referral,20,20,20,20,20,100,Hot Lead
+L004,Apex Consulting,Consulting,Rohan Desai,Junior Analyst,11-50,Looking for project management tools,No budget confirmed,2027,Cold Email,15,5,10,5,10,45,Low Priority
+L005,FinServ Capital,Finance,Sneha Iyer,CFO,1001-5000,Reporting takes 3 days manually every month,Allocated ₹12L for digital transformation,Q3 2026,LinkedIn,20,20,20,20,20,100,Hot Lead
+L006,MediCore Hospitals,Healthcare,Vijay Kumar,IT Director,201-500,Patient data scattered across 3 systems,Exploring options,Q4 2026,Referral,20,20,20,10,20,90,Hot Lead
+L007,Sunrise Textiles,Manufacturing,Deepa Rao,Owner,1-10,No digital presence at all,Very limited budget,2027,Cold Email,10,15,5,5,5,40,Low Priority
+L008,CloudAxis Tech,IT Services,Aditya Singh,CTO,51-200,Dev team spending too much time on manual testing,Budget approved ₹6L,Q3 2026,LinkedIn,20,20,20,20,15,95,Hot Lead
+L009,Urban Eats,Food & Beverage,Meera Pillai,Brand Manager,11-50,Social media engagement declining,₹1L monthly marketing budget,Q3 2026,Google Ads,15,15,15,15,10,70,Warm Lead
+L010,Horizon Builders,Real Estate,Suresh Nambiar,MD,201-500,Lead leakage in sales pipeline,Willing to invest ₹4L,Q4 2026,Referral,20,20,20,20,20,100,Hot Lead
+L011,DataSync Analytics,Data & AI,Ritu Gupta,VP Product,51-200,No structured way to present insights to clients,Budget in approval,Q3 2026,LinkedIn,20,20,20,10,15,85,Hot Lead
+L012,FastMove Courier,Logistics,Prakash Joshi,COO,501-1000,Customer complaints about delivery updates,₹3L budgeted,Q4 2026,Google Ads,20,20,15,15,20,90,Hot Lead
+L013,EduPath Learning,EdTech,Ananya Krishnan,Growth Head,51-200,User drop-off after free trial signup,Exploring AI tools budget,Q3 2026,LinkedIn,20,15,20,10,15,80,Hot Lead
+L014,RetailX India,Retail,Manish Tiwari,Store Manager,1-10,Not sure what problem to solve,No budget,2027,Cold Email,10,5,5,0,5,25,Low Priority
+L015,Neon Digital Agency,Marketing,Shruti Bhat,Founder,11-50,Client reporting takes too long each month,₹2L per quarter,Q3 2026,Referral,15,20,20,15,10,80,Hot Lead
+L016,HealthTrack Clinics,Healthcare,Dr. Ramesh Pai,CEO,51-200,Patient appointment no-shows causing revenue loss,₹5L annual budget,Q4 2026,LinkedIn,20,20,20,20,15,95,Hot Lead
+L017,AutoParts Direct,Manufacturing,Gaurav Shah,Sales Head,201-500,No system to track which parts are high-margin,Budget in Q4,Q4 2026,Google Ads,20,20,15,10,20,85,Hot Lead
+L018,WealthFirst Advisors,Finance,Pooja Menon,Director,11-50,Client communication is entirely manual,₹3L confirmed,Q3 2026,Referral,20,20,20,20,10,90,Hot Lead
+L019,BrightSpark Events,Events,Nikhil Jain,Event Coordinator,1-10,Just starting out, exploring options,No budget,2027,Cold Email,5,5,5,0,5,20,Low Priority
+L020,Pinnacle Software,SaaS,Aishwarya Rao,Head of Customer Success,201-500,High churn rate and no early warning system,₹7L digital budget approved,Q2 2026,LinkedIn,20,20,20,20,20,100,Hot Lead
